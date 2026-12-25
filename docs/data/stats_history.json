@@ -390,5 +390,13 @@
     "ausser_betrieb": 865,
     "unbekannt": 8824,
     "total": 21655
+  },
+  {
+    "date": "2026-12-25",
+    "frei": 11087,
+    "besetzt": 847,
+    "ausser_betrieb": 882,
+    "unbekannt": 8837,
+    "total": 21653
   }
 ]
